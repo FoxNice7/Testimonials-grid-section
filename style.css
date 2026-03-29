@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    background-color: rgba(245, 245, 245);
+}
+main{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+.main-container {
+    display: grid;
+    width: 80vw;
+    height: 50vh;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+        "a a b c"
+        "d e e c";
+    gap: 20px;
+}
+
+.box1 {
+    grid-area: a;
+    background-color: rgba(115, 63, 200);
+    color: white;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+
+
+.personal {
+    display: flex;
+    align-items: center;
+}
+
+.personal>figure>img {
+    border-radius: 50%;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    font-size: smaller;
+}
+
+.quotes {
+    
+}
+
+.title {
+    margin: 1rem;
+    font-size: 22px;
+    font-weight: 700;
+}
+.descr{
+    margin: 1rem;
+    font-size: 16px;
+    font-weight: 200;
+}
+
+.box2 {
+    grid-area: b;
+    background-color: rgba(73, 85, 107);
+    color: white;
+    border-radius: 10px;
+}
+
+.box3 {
+    grid-area: d;
+    background-color: rgba(255, 255, 255);
+    border-radius: 10px;
+}
+
+.box4 {
+    grid-area: e;
+    background-color: rgba(25, 31, 45);
+    color: white;
+    border-radius: 10px;
+}
+
+.box5 {
+    grid-area: c;
+    background-color: rgba(255, 255, 255);
+    border-radius: 10px;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 48rem){
+    .main-container{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+}
